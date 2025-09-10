@@ -467,6 +467,11 @@ const monitorTypeMap = {
 }
 
 /**
+* 环境变量配置
+ */
+const showMonitorLinks = import.meta.env.VITE_SHOW_MONITOR_LINKS !== 'false'
+
+/**
  * 获取监控类型
  */
 const getMonitorType = computed(() => (monitor) => {
