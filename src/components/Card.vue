@@ -47,11 +47,12 @@
               {{ monitor.friendly_name }}
             </h2>
             <Icon 
+              v-if="showMonitorLinks"
               icon="bi:link-45deg" 
               class="w-5 h-5 p-1.5 rounded-full transition-colors duration-200
                 text-gray-400 hover:text-gray-600 hover:bg-gray-100
                 dark:text-gray-500 dark:hover:text-gray-400 dark:hover:bg-gray-700/50
-                box-content"
+                box-content cursor-pointer"
               @click="openUrl(monitor.url)"
             />
           </div>
